@@ -1,0 +1,47 @@
+body{
+    background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3BneXJoNGg1aW55dWFoZ2d2Yjc1djZ2YjY3ODFwaXQ5c3poZXp6dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/lJNoBCvQYp7nq/giphy.gif");
+background-size: cover;
+background-position: center;
+}
+h1 , h2 {
+    display: flex;
+    background-clip: text;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 40px;
+}
+button{ 
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; 
+    margin: 0 auto;
+    padding: 20px;
+    background: black;
+    width: 100px;
+    border-radius: 10px;
+    color: white;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+span{
+    font-size: 50px;
+    border-bottom: 2px solid black;
+}
+input{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    background: black;
+    color: white;
+    border-bottom: 2px solid black;
+}
+.in{
+     display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
